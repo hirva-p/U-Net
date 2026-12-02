@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+checkpoints/*.pt
+checkpoints/train_log.csv
+data/raw/*.tif
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+data/raw/
